@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-AAMR810402HMCLRN03
+AAMR810402HMCLRN03
